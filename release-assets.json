@@ -1,0 +1,38 @@
+{
+  "product": "spira",
+  "version": "0.3.0-beta.1",
+  "sourceDistribution": "binary-only",
+  "sourceCommit": "a592e3c007eb37903eeda6f70f7bc64099b859ad",
+  "assets": [
+    {
+      "name": "SHA256SUMS",
+      "sizeBytes": 481,
+      "sha256": "11d827c2911b4214cb0b9f878095470acb953b96eff4160c3d7d722313dfe4e3"
+    },
+    {
+      "name": "Spira-Reforged-0.3.0-data.zip",
+      "sizeBytes": 348094199,
+      "sha256": "0e918af07cd8b06a8409921aef3f3884afacc645c937bb1b01633428d29ac501"
+    },
+    {
+      "name": "Spira-Reforged-0.3.0-release-notes.md",
+      "sizeBytes": 20864,
+      "sha256": "84769d3a2ec25901d284b4153e8e8c73f61f431ce9225187e420b7bcf48c2b7a"
+    },
+    {
+      "name": "Spira-Reforged-0.3.0-release.json",
+      "sizeBytes": 1322,
+      "sha256": "ae849f243a5a1ee46384811644b33fd5701c5eecc93198852e1e5381b2be1daf"
+    },
+    {
+      "name": "Spira-Reforged-0.3.0-snapshot.fmx",
+      "sizeBytes": 354675515,
+      "sha256": "a63f14c3c34d01f0225f7e8cba5652991a23f5a53e39b1355881c6e1a3255085"
+    },
+    {
+      "name": "inventory.json",
+      "sizeBytes": 1017455,
+      "sha256": "52854c8766767fd55107ba4003a887ff0dd953863798ecb1aca657141dedf183"
+    }
+  ]
+}
