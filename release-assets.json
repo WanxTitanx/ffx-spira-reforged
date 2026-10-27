@@ -7,7 +7,7 @@
     {
       "name": "SHA256SUMS",
       "sizeBytes": 481,
-      "sha256": "11d827c2911b4214cb0b9f878095470acb953b96eff4160c3d7d722313dfe4e3"
+      "sha256": "c4c470c19d92abf1a86dbf94c70e2d22455941a046116cf904d03918fce596fb"
     },
     {
       "name": "Spira-Reforged-0.3.0-data.zip",
@@ -16,8 +16,8 @@
     },
     {
       "name": "Spira-Reforged-0.3.0-release-notes.md",
-      "sizeBytes": 20864,
-      "sha256": "84769d3a2ec25901d284b4153e8e8c73f61f431ce9225187e420b7bcf48c2b7a"
+      "sizeBytes": 20768,
+      "sha256": "a0e84f570a7781d530adab7c1a1b6ffa36e75857a6f76d484d7ba439a85c27b2"
     },
     {
       "name": "Spira-Reforged-0.3.0-release.json",

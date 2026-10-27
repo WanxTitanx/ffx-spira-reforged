@@ -2,7 +2,7 @@
 
 ## English
 
-The next content update adds learned passives, exclusive character actions and new battle effects, with lessons in both Standard and Expert Sphere Grids. It also revises Dark Anima, the Dark Yojimbo gauntlet and equipment interactions. Prepared as beta 0.3.0; the release date remains unassigned.
+This content update adds learned passives, exclusive character actions and new battle effects, with lessons in both Standard and Expert Sphere Grids. It also revises Dark Anima, the Dark Yojimbo gauntlet and equipment interactions. Released as beta 0.3.0.
 
 ### Highlights
 
@@ -72,7 +72,7 @@ The next content update adds learned passives, exclusive character actions and n
 
 ## Português (Brasil)
 
-A próxima atualização adiciona passivas aprendidas, ações exclusivas e novos efeitos de batalha, com lições nas grades Padrão e Expert. Também revisa Dark Anima, a sequência do Dark Yojimbo e interações de equipamentos. Preparado como beta 0.3.0; a data de lançamento permanece sem definição.
+Esta atualização adiciona passivas aprendidas, ações exclusivas e novos efeitos de batalha, com lições nas grades Padrão e Expert. Também revisa Dark Anima, a sequência do Dark Yojimbo e interações de equipamentos. Publicado como beta 0.3.0.
 
 ### Destaques
 
