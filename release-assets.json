@@ -24,6 +24,12 @@
     "url": "https://github.com/WanxTitanx/ffx-spira-reforged/releases/download/0.3.1-beta.1/Spira-Reforged-0.3.1-release-notes.md"
   },
   {
+    "name": "Spira-Reforged-0.3.1-release.json",
+    "sizeBytes": 4524,
+    "sha256": "a8f69f9377253b80a0368b7ce9992b0bdf609c9bc4881c0b36d5677d283a194d",
+    "url": "https://github.com/WanxTitanx/ffx-spira-reforged/releases/download/0.3.1-beta.1/Spira-Reforged-0.3.1-release.json"
+  },
+  {
     "name": "Spira-Reforged-0.3.1-snapshot.fmx",
     "sizeBytes": 354893965,
     "sha256": "1ae74c708bde78d13a514055bc4f221079850c0311e1240cb7f60ea9f72eece2",
@@ -36,15 +42,9 @@
     "url": "https://github.com/WanxTitanx/ffx-spira-reforged/releases/download/0.3.1-beta.1/inventory.json"
   },
   {
-    "name": "Spira-Reforged-0.3.1-release.json",
-    "sizeBytes": 2725,
-    "sha256": "c64d27c69ddb1288e60e481ec41639824a5ab4fc60110195f02663b58b7cfde2",
-    "url": "https://github.com/WanxTitanx/ffx-spira-reforged/releases/download/0.3.1-beta.1/Spira-Reforged-0.3.1-release.json"
-  },
-  {
     "name": "SHA256SUMS",
     "sizeBytes": 691,
-    "sha256": "0dba9290050b9fb2dfaab65867fc22b7e9de65d92d84b658178a453d95fc82c5",
+    "sha256": "db6225b007eec3fc16947732aec42a2fb1afd559dd36c184ab5295608fb1b0c5",
     "url": "https://github.com/WanxTitanx/ffx-spira-reforged/releases/download/0.3.1-beta.1/SHA256SUMS"
   }
 ]
